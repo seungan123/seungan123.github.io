@@ -21,6 +21,7 @@ Jekyll::Hooks.register :posts, :post_render do |post|
       link.remove if link.at_css("i.fa-hashtag")
     end
     next if heading.key?("data-toc-skip")
+    next if heading.key?("data-no-number")
 
     level = heading.name[1].to_i
     counters[level] += 1

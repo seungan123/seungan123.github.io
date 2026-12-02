@@ -527,3 +527,25 @@ main .categories.card, main .categories .card-header, main .tag { border-radius:
   min-height: 3.15rem;
 }
 .journal-header #search { margin: 0; }
+
+/* Collapsible challenge write-ups */
+.content .problem-details { margin-block: .25rem; }
+.content .problem-details > summary {
+  padding-block: .6rem;
+  cursor: pointer;
+  list-style-position: outside;
+}
+.content .problem-details > summary::marker { color: var(--journal-muted); }
+.content .problem-details > summary > h3 {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.25rem, 1.15rem + .4vw, 1.5rem);
+  line-height: 1.45;
+}
+.content .problem-details > summary:focus-visible {
+  outline: 2px solid var(--journal-accent);
+  outline-offset: 4px;
+}
+.content .problem-details[open] { padding-bottom: 1.5rem; }
